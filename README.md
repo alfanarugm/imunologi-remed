@@ -2,6 +2,8 @@
 
 Aplikasi web statis untuk latihan soal **berbentuk kasus** persiapan remediasi Imunologi. Seluruh soal, pembahasan, gambar slide, dan fitur belajar ada di folder ini — tanpa server, tanpa database, tanpa build tool. Cukup unggah ke GitHub Pages (atau hosting statis lain) lalu bagikan tautannya.
 
+**Tautan aktif:** https://alfanarugm.github.io/imunologi-remed/ · **Repositori:** https://github.com/alfanarugm/imunologi-remed
+
 Disusun dari materi kuliah Imunologi 2026 (Bab 01–06 dan 08–11). Gaya tampilan dan alur belajar mengikuti aplikasi latihan Biologi Manusia, dengan data soal, pembahasan, dan gambar yang baru.
 
 ![Tampilan menu](assets/preview-menu.webp)
@@ -67,6 +69,18 @@ Tidak ada dependensi, tidak ada proses build. Koneksi internet hanya dipakai unt
 
 ## Publikasi ke GitHub Pages
 
+Situs ini sudah diterbitkan di **https://alfanarugm.github.io/imunologi-remed/** dari repositori https://github.com/alfanarugm/imunologi-remed (publik, branch `main`, folder root). Untuk memperbarui konten, cukup ubah berkas terkait lalu:
+
+```powershell
+git add .
+git commit -m "Perbarui soal/UI"
+git push
+```
+
+GitHub Pages akan memuat ulang dalam 1–2 menit.
+
+### Jika ingin menerbitkan dari nol di akun lain
+
 1. Buat repositori baru di GitHub, misalnya `imunologi-remed` (publik).
 2. Dari folder ini, jalankan:
 
@@ -78,8 +92,6 @@ Tidak ada dependensi, tidak ada proses build. Koneksi internet hanya dipakai unt
    git remote add origin https://github.com/<username>/imunologi-remed.git
    git push -u origin main
    ```
-
-   Jika repo sudah diinisialisasi dan di-commit sebelumnya, lewati `git init`/`git add`/`git commit`; cukup tambahkan remote lalu push.
 
 3. Di GitHub: **Settings > Pages > Source: Deploy from a branch > Branch: `main` > `/ (root)` > Save**.
 4. Tunggu 1–2 menit. Situs tersedia di `https://<username>.github.io/imunologi-remed/`.
