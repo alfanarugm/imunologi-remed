@@ -223,8 +223,10 @@ function openIdentity(force) {
   $("#idsave").textContent = force ? "Mulai belajar" : "Simpan";
   $("#idcancel").hidden = !!force;
   $("#idfine").textContent = CONFIG.submitUrl
-    ? "Kemajuan tersimpan di browser ini. Laporan latihan dikirim ke dosen saat kamu menyelesaikan sesi."
-    : "Kemajuan tersimpan di browser ini. Tidak ada data yang dikirim ke server.";
+    ? "Kemajuan tersimpan di browser ini. Laporan latihan dikirim ke dosen saat kamu menyelesaikan sesi." + (CONFIG.waNumber ? " Kamu juga bisa mengirim laporan lewat WhatsApp dari layar hasil." : "")
+    : CONFIG.waNumber
+      ? "Kemajuan tersimpan di browser ini. Di layar hasil tersedia tombol untuk mengirim laporan lewat WhatsApp; data baru dibagikan bila tombol itu kamu tekan."
+      : "Kemajuan tersimpan di browser ini. Tidak ada data yang dikirim ke server.";
   $("#idname").value = profile ? profile.name : prefill.name;
   $("#idemail").value = profile ? profile.email : prefill.email;
   $("#iderr").hidden = true;

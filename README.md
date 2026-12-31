@@ -106,13 +106,13 @@ Di bagian atas `index.html`:
 ```js
 window.CONFIG = {
   submitUrl: "",                 // URL Web App Google Apps Script (diakhiri /exec)
-  waNumber: "",                  // nomor WhatsApp tujuan, contoh "6281234567890"
+  waNumber: "6285155155269",     // nomor WhatsApp tujuan (dari 085155155269); kosongkan untuk menonaktifkan
   app: "imunologi-remed"
 };
 ```
 
 - **Google Sheet**: pasang `apps-script.gs` dari dalam Google Sheet (**Ekstensi > Apps Script**), deploy sebagai Web app, lalu tempel URL `/exec` ke `submitUrl`. Lembar **Log**, **Rekap**, dan **Ujian** dibuat otomatis.
-- **WhatsApp**: isi `waNumber`; tombol *Kirim laporan via WhatsApp* muncul di layar hasil dan membuka WhatsApp dengan pesan yang sudah terisi (baru terkirim bila pengguna menekan kirim).
+- **WhatsApp**: `waNumber` sudah diisi `"6285155155269"`; tombol *Kirim laporan via WhatsApp* muncul di layar hasil dan membuka WhatsApp dengan pesan yang sudah terisi (baru terkirim bila pengguna menekan kirim).
 - Detail langkah, isi kolom, dan pemecahan masalah ada di [`PANDUAN.md`](PANDUAN.md).
 
 Tanpa keduanya, aplikasi berjalan sepenuhnya lokal dan tidak mengirim data ke mana pun.
@@ -163,5 +163,5 @@ Setelah mengubah `questions.js`:
 - [x] 25 gambar slide dengan caption + sumber (berkas dan halaman)
 - [x] Mode belajar, ulangi salah, tanda, simulasi ujian 60 menit, latihan per topik, daftar nomor
 - [x] Progres tersimpan di browser, riwayat sesi, tema terang/gelap, tampilan ponsel
-- [x] Tanpa `submitUrl`/`waNumber` bawaan; laporan hanya aktif bila diisi penyelenggara
+- [x] Laporan hanya aktif bila `CONFIG` diisi; saat ini `submitUrl` kosong dan `waNumber` berisi nomor dosen
 - [x] Diuji otomatis di Chrome (semua tipe soal, skor 50/50, simulasi ujian, multi-topik, mode gelap, ponsel 390 px)

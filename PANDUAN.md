@@ -70,7 +70,7 @@ Jika di layar hasil muncul "Laporan belum terkirim", tunggu sebentar lalu tekan 
 
 ## B. Kirim laporan via WhatsApp (opsional, tanpa Google Sheet)
 
-Isi `waNumber` dengan nomor WhatsApp tujuan, contoh `"6281234567890"`. Di layar hasil akan muncul tombol **Kirim laporan via WhatsApp** yang membuka WhatsApp dengan pesan laporan yang sudah terisi (nama, email, mode, waktu, hasil, progres, daftar nomor yang perlu diulang). Pengguna tinggal menekan kirim. Pesan **tidak** terkirim otomatis dan tidak ada data yang dikirim sebelum pengguna menekan tombol tersebut.
+waNumber saat ini diisi `"6285155155269"` (dari nomor `085155155269`; angka 0 di depan diganti kode negara 62). Tombol **Kirim laporan via WhatsApp** muncul di layar hasil dan membuka WhatsApp dengan pesan laporan yang sudah terisi (nama, email, mode, waktu, hasil, progres, daftar nomor yang perlu diulang). Pengguna tinggal menekan kirim. Pesan **tidak** terkirim otomatis dan tidak ada data yang dikirim sebelum pengguna menekan tombol tersebut dan mengirim pesannya.
 
 Kamu bisa memakai Google Sheet, WhatsApp, keduanya, atau tidak sama sekali.
 
