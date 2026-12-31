@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latihan Remedial Imunologi</title>
+<meta name="description" content="Latihan soal remedi Imunologi: 50 butir kasus (25 pilihan ganda, 5 isian singkat, 5 set menjodohkan, 5 esai), pembahasan bergambar, dan simulasi ujian.">
+<meta name="theme-color" content="#0b463a" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b463a'/%3E%3Cpath d='M16 6 9 9v6c0 5 3 8.3 7 11 4-2.7 7-6 7-11V9l-7-3Z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='m12.5 15 2.5 2.5 5-5' fill='none' stroke='%23f2b13c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0e1513" media="(prefers-color-scheme: dark)">
+<script>
+/* ===== PENGATURAN UNTUK DOSEN: ubah dua nilai di bawah ini ===== */
+/* submitUrl : tempel URL Web App Google Apps Script (diakhiri /exec) */
+/* waNumber  : nomor WhatsApp tujuan, contoh "6281234567890"        */
+window.CONFIG = {
+  submitUrl: "",
+  waNumber: "",
+  app: "imunologi-remed"
+};
+</script>
+<script>
+(function(){var t="auto";try{t=localStorage.getItem("imunologi-theme-v1")||"auto";}catch(e){}if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.dataset.theme=t;})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Lewati ke konten</a>
+
+<header class="appbar">
+  <div class="bar-in">
+    <div class="brand">
+      <span class="logo js-logo" aria-hidden="true"></span>
+      <h1>Imunologi<small>Latihan Remedial</small></h1>
+    </div>
+    <div class="bar-actions">
+      <button type="button" class="iconbtn" id="theme" aria-label="Ganti tema terang atau gelap"></button>
+      <button type="button" class="chip profile" id="prof" hidden></button>
+      <button type="button" class="btn ghost sm" id="home" hidden>Keluar</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<dialog id="iddlg" class="modal" aria-labelledby="idtitle">
+  <form id="idform" novalidate>
+    <div class="idmark js-logo" aria-hidden="true"></div>
+    <h2 id="idtitle">Sebelum mulai</h2>
+    <p class="mut" id="idlead">Isi nama dan email untuk menyimpan progres belajarmu.</p>
+    <label class="field"><span>Nama lengkap</span><input id="idname" name="name" type="text" autocomplete="name" required maxlength="60" placeholder="Contoh: Nama Mahasiswa"></label>
+    <label class="field"><span>Email</span><input id="idemail" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required maxlength="100" placeholder="Contoh: nama@email.com"></label>
+    <p class="fielderr" id="iderr" role="alert" hidden></p>
+    <p class="fine" id="idfine">Kemajuan belajar tersimpan di browser ini.</p>
+    <div class="modes">
+      <button type="submit" class="btn primary" id="idsave">Mulai belajar</button>
+      <button type="button" class="btn ghost" id="idcancel" hidden>Batal</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="ask" class="modal sm" aria-labelledby="am">
+  <p id="am"></p>
+  <div class="modes end">
+    <button type="button" class="btn ghost" id="an">Batal</button>
+    <button type="button" class="btn danger" id="ay">Ya</button>
+  </div>
+</dialog>
+
+<dialog id="navdlg" class="sheet" aria-labelledby="navtitle">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <div>
+        <h2 id="navtitle">Daftar nomor</h2>
+        <p id="navsub"></p>
+      </div>
+      <button type="button" class="iconbtn" id="navclose" aria-label="Tutup daftar nomor">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="legend" id="navlegend"></div>
+    <div class="grid" id="navgrid"></div>
+    <div id="navfoot"></div>
+  </div>
+</dialog>
+
+<dialog id="zoom" class="zoomdlg" aria-label="Gambar diperbesar">
+  <div class="zoom-in">
+    <img id="zi" alt="">
+    <div class="zoom-bar">
+      <span id="zc"></span>
+      <button type="button" class="btn sm" id="zx">Tutup</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
